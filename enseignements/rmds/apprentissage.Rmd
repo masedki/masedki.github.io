@@ -12,12 +12,16 @@ output:
 
 [Arbres](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap2.pdf)
 
+[Agrégation d'arbres](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap3.pdf)
 
 
 ### notebooks
 [notebook intro](http://masedki.github.io/enseignements/notebooks/apprentissage/TP_kppv_enonce.ipynb)
 
 [notebook intro (corrigé)](http://masedki.github.io/enseignements/notebooks/apprentissage/TP_kppv_corrige.ipynb)
+
+[notebook arbres et agrégation](http://masedki.github.io/enseignements/notebooks/apprentissage/TP2_arbres_agregation_enonce.ipynb)
+
 
 <!-- [Partie 1](http://masedki.github.io/enseignements/pdfs/apprentissage/partie1.pdf) -->
 
