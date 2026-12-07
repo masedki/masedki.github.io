@@ -17,7 +17,7 @@ output:
 
 [Exercices](http://masedki.github.io/enseignements/pdfs/ds/exos.pdf)
 
-[Solutions des excercices](http://masedki.github.io/enseignements/pdfs/ds/solutions_exercices_1_5.pdf)
+[Solutions des excercices](http://masedki.github.io/enseignements/pdfs/ds/exercices_demarche_stat.pdf)
 
 <!-- [Examens 2023/2024](http://masedki.github.io/enseignements/pdfs/ds/devoir24.pdf)[ + 2021/2022](http://masedki.github.io/enseignements/pdfs/ds/examen2122.pdf) -->
 
