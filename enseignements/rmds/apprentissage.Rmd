@@ -14,6 +14,7 @@ output:
 
 [Agrégation d'arbres](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap3.pdf)
 
+[Réseaux de neurones](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap4.pdf)
 
 ### notebooks
 [notebook intro](http://masedki.github.io/enseignements/notebooks/apprentissage/TP_kppv_enonce.ipynb)
@@ -21,6 +22,8 @@ output:
 [notebook intro (corrigé)](http://masedki.github.io/enseignements/notebooks/apprentissage/TP_kppv_corrige.ipynb)
 
 [notebook arbres et agrégation](http://masedki.github.io/enseignements/notebooks/apprentissage/TP2_arbres_agregation_enonce.ipynb)
+
+[notebook Pytorch et descente du gradient](http://masedki.github.io/enseignements/notebooks/apprentissage/TP3_gradient_pytorch_enonce.ipynb)
 
 
 <!-- [Partie 1](http://masedki.github.io/enseignements/pdfs/apprentissage/partie1.pdf) -->
