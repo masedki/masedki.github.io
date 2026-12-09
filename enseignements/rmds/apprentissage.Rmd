@@ -23,6 +23,9 @@ output:
 
 [notebook arbres et agrégation](http://masedki.github.io/enseignements/notebooks/apprentissage/TP2_arbres_agregation_enonce.ipynb)
 
+[notebook RF et GBM sur le jeu de données assurance](http://masedki.github.io/enseignements/notebooks/apprentissage/rf_gbm_regression.ipynb)
+
+
 [notebook Pytorch et descente du gradient](http://masedki.github.io/enseignements/notebooks/apprentissage/TP3_gradient_pytorch_enonce.ipynb)
 
 
