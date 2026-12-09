@@ -26,6 +26,12 @@ output:
 [notebook Pytorch et descente du gradient](http://masedki.github.io/enseignements/notebooks/apprentissage/TP3_gradient_pytorch_enonce.ipynb)
 
 
+### Code R 
+[RF et GBM pour la classification](http://masedki.github.io/enseignements/notebooks/rcode/rf_gbm_classif.R)
+
+[RF et GBM pour la régression](http://masedki.github.io/enseignements/notebooks/rcode/rf_gbm_regression.R)
+
+
 <!-- [Partie 1](http://masedki.github.io/enseignements/pdfs/apprentissage/partie1.pdf) -->
 
 <!-- [Partie 2](http://masedki.github.io/enseignements/pdfs/apprentissage/partie2.pdf) -->
