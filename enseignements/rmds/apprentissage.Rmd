@@ -16,6 +16,8 @@ output:
 
 [Réseaux de neurones](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap4.pdf)
 
+[Réseaux de neurones convolutifs](http://masedki.github.io/enseignements/pdfs/apprentissage/apprentissage_supervise_chap5.pdf)
+
 ### notebooks
 [notebook intro](http://masedki.github.io/enseignements/notebooks/apprentissage/TP_kppv_enonce.ipynb)
 
@@ -27,6 +29,8 @@ output:
 
 
 [notebook Pytorch et descente du gradient](http://masedki.github.io/enseignements/notebooks/apprentissage/TP3_gradient_pytorch_enonce.ipynb)
+
+[notebook CNN (LeNet et AlexNet)](http://masedki.github.io/enseignements/notebooks/apprentissage/TP4_LeNet_AlexNet_enonce.ipynb)
 
 
 ### Code R 
